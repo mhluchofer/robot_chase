@@ -22,7 +22,8 @@ ament_target_dependencies(robot_chase
 	rclcpp
 	geometry_msgs
 	tf2
-	tf2_ros)
+	tf2_ros
+	tf2_geometry_msgs)
 
 #Install executables
 install(TARGETS
